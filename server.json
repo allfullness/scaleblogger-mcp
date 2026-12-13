@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.allfullness/scaleblogger",
+  "title": "ScaleBlogger",
+  "description": "Hosted MCP server for ScaleBlogger marketing operations.",
+  "version": "1.0.0",
+  "websiteUrl": "https://scaleblogger.com/developers",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/allfullness/scaleblogger-mcp",
+    "id": "1494767532"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.scaleblogger.com/api/mcp"
+    }
+  ]
+}
