@@ -1,5 +1,7 @@
 # ScaleBlogger MCP
 
+[![AllMCPs](https://allmcps.com/api/badge/scaleblogger?style=directory)](https://allmcps.com/mcp/scaleblogger?verify=93cc5854-36dd-47d6-9b16-61662082d953)
+
 Public connection documentation and registry metadata for the hosted ScaleBlogger MCP server.
 
 The ScaleBlogger application and hosted MCP service are closed source. This repository intentionally contains only public integration documentation and machine-readable metadata; it contains no application source code, secrets, credentials, or customer data.
