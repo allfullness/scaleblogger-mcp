@@ -44,6 +44,10 @@ Client-specific configuration shape varies. Use the public guide at `https://app
 
 [`server.json`](./server.json) is the machine-readable MCP server card for this hosted server. The production server also serves the same discovery metadata at `https://app.scaleblogger.com/.well-known/mcp.json`.
 
+## License
+
+The documentation and metadata in this repository are MIT-licensed. This repository license does not license the closed-source ScaleBlogger application or hosted service.
+
 ## Security and maintainer contact
 
 Report security or integration concerns to `mcp@scaleblogger.com`. Do not include secrets, access tokens, customer data, or exploit payloads in public issues.
